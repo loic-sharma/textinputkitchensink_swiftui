@@ -1,21 +1,23 @@
-//
-//  ContentView.swift
-//  TextInput
-//
-//  Created by Loïc Sharma on 8/4/25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+      Text("""
+Use the **Scheme Selector** to select a sample app.
+
+In the Xcode toolbar, you should see something like:
+
+```
+TextInput > iPhone device
+```
+
+Press **TextInput** to open the **Scheme Selector**.
+
+Switch to a sample app, like **001_TextField**.
+
+Press run to launch the **001_TextField** sample app.
+""")
+          .padding()
     }
 }
 

@@ -1,10 +1,3 @@
-//
-//  TextInputApp.swift
-//  TextInput
-//
-//  Created by Loïc Sharma on 8/4/25.
-//
-
 import SwiftUI
 
 @main

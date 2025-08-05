@@ -8,6 +8,9 @@
 
 /* Begin PBXFileReference section */
 		409926972E416E5B005EA475 /* TextInput.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TextInput.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		409926AC2E416F7F005EA475 /* 001_TextField.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 001_TextField.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		409926BB2E4178CF005EA475 /* 002_Login.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 002_Login.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		409926CA2E417DD6005EA475 /* 003_Multiline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 003_Multiline.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +19,46 @@
 			path = TextInput;
 			sourceTree = "<group>";
 		};
+		409926AD2E416F7F005EA475 /* 001_TextField */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = 001_TextField;
+			sourceTree = "<group>";
+		};
+		409926BC2E4178CF005EA475 /* 002_Login */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = 002_Login;
+			sourceTree = "<group>";
+		};
+		409926CB2E417DD6005EA475 /* 003_Multiline */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = 003_Multiline;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		409926942E416E5B005EA475 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926A92E416F7F005EA475 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926B82E4178CF005EA475 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926C72E417DD6005EA475 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +72,9 @@
 			isa = PBXGroup;
 			children = (
 				409926992E416E5B005EA475 /* TextInput */,
+				409926AD2E416F7F005EA475 /* 001_TextField */,
+				409926BC2E4178CF005EA475 /* 002_Login */,
+				409926CB2E417DD6005EA475 /* 003_Multiline */,
 				409926982E416E5B005EA475 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +83,9 @@
 			isa = PBXGroup;
 			children = (
 				409926972E416E5B005EA475 /* TextInput.app */,
+				409926AC2E416F7F005EA475 /* 001_TextField.app */,
+				409926BB2E4178CF005EA475 /* 002_Login.app */,
+				409926CA2E417DD6005EA475 /* 003_Multiline.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +115,72 @@
 			productReference = 409926972E416E5B005EA475 /* TextInput.app */;
 			productType = "com.apple.product-type.application";
 		};
+		409926AB2E416F7F005EA475 /* 001_TextField */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 409926B42E416F80005EA475 /* Build configuration list for PBXNativeTarget "001_TextField" */;
+			buildPhases = (
+				409926A82E416F7F005EA475 /* Sources */,
+				409926A92E416F7F005EA475 /* Frameworks */,
+				409926AA2E416F7F005EA475 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				409926AD2E416F7F005EA475 /* 001_TextField */,
+			);
+			name = 001_TextField;
+			packageProductDependencies = (
+			);
+			productName = 001_TextField;
+			productReference = 409926AC2E416F7F005EA475 /* 001_TextField.app */;
+			productType = "com.apple.product-type.application";
+		};
+		409926BA2E4178CF005EA475 /* 002_Login */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 409926C32E4178D0005EA475 /* Build configuration list for PBXNativeTarget "002_Login" */;
+			buildPhases = (
+				409926B72E4178CF005EA475 /* Sources */,
+				409926B82E4178CF005EA475 /* Frameworks */,
+				409926B92E4178CF005EA475 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				409926BC2E4178CF005EA475 /* 002_Login */,
+			);
+			name = 002_Login;
+			packageProductDependencies = (
+			);
+			productName = 002_Login;
+			productReference = 409926BB2E4178CF005EA475 /* 002_Login.app */;
+			productType = "com.apple.product-type.application";
+		};
+		409926C92E417DD6005EA475 /* 003_Multiline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 409926D22E417DD7005EA475 /* Build configuration list for PBXNativeTarget "003_Multiline" */;
+			buildPhases = (
+				409926C62E417DD6005EA475 /* Sources */,
+				409926C72E417DD6005EA475 /* Frameworks */,
+				409926C82E417DD6005EA475 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				409926CB2E417DD6005EA475 /* 003_Multiline */,
+			);
+			name = 003_Multiline;
+			packageProductDependencies = (
+			);
+			productName = 003_Multiline;
+			productReference = 409926CA2E417DD6005EA475 /* 003_Multiline.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -81,6 +192,15 @@
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					409926962E416E5B005EA475 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					409926AB2E416F7F005EA475 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					409926BA2E4178CF005EA475 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					409926C92E417DD6005EA475 = {
 						CreatedOnToolsVersion = 16.4;
 					};
 				};
@@ -100,6 +220,9 @@
 			projectRoot = "";
 			targets = (
 				409926962E416E5B005EA475 /* TextInput */,
+				409926AB2E416F7F005EA475 /* 001_TextField */,
+				409926BA2E4178CF005EA475 /* 002_Login */,
+				409926C92E417DD6005EA475 /* 003_Multiline */,
 			);
 		};
 /* End PBXProject section */
@@ -112,10 +235,52 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		409926AA2E416F7F005EA475 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926B92E4178CF005EA475 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926C82E417DD6005EA475 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		409926932E416E5B005EA475 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926A82E416F7F005EA475 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926B72E4178CF005EA475 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		409926C62E417DD6005EA475 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -302,6 +467,174 @@
 			};
 			name = Release;
 		};
+		409926B52E416F80005EA475 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-01-TextField";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		409926B62E416F80005EA475 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-01-TextField";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		409926C42E4178D0005EA475 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-02-Login";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		409926C52E4178D0005EA475 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-02-Login";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		409926D32E417DD7005EA475 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-03-Multiline";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		409926D42E417DD7005EA475 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8QB4VV633;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "loicsharma.-03-Multiline";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -319,6 +652,33 @@
 			buildConfigurations = (
 				409926A32E416E5C005EA475 /* Debug */,
 				409926A42E416E5C005EA475 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		409926B42E416F80005EA475 /* Build configuration list for PBXNativeTarget "001_TextField" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				409926B52E416F80005EA475 /* Debug */,
+				409926B62E416F80005EA475 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		409926C32E4178D0005EA475 /* Build configuration list for PBXNativeTarget "002_Login" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				409926C42E4178D0005EA475 /* Debug */,
+				409926C52E4178D0005EA475 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		409926D22E417DD7005EA475 /* Build configuration list for PBXNativeTarget "003_Multiline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				409926D32E417DD7005EA475 /* Debug */,
+				409926D42E417DD7005EA475 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
